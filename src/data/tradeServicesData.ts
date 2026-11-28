@@ -59,7 +59,7 @@ export const OUR_SERVICES_MENU: OurServiceMenuItem[] = [
     summary:
       'Distribution board diagnostics, RCCB breaker trips, socket and isolator replacement, indoor/outdoor lighting, and pump wiring.',
     image: electricImg,
-    imageAlt: 'Electrician in blue workwear testing a residential breaker panel with a multimeter in Doha',
+    imageAlt: "Close-up of an electrician's gloved hands testing a residential breaker panel with a multimeter",
   },
   {
     index: '03',
@@ -154,7 +154,7 @@ export const TRADE_SERVICES: TradeServiceDetail[] = [
     propertyScope: 'Residential & Commercial',
     responseWindow: 'Same-day Doha dispatch',
     image: electricImg,
-    imageAlt: 'Electrician in blue workwear testing a residential breaker panel with a multimeter in Doha',
+    imageAlt: "Close-up of an electrician's gloved hands testing a residential breaker panel with a multimeter",
     summary:
       'Safe fault troubleshooting, distribution board repairs, socket and switch replacement, indoor/outdoor lighting, and water heater electrical connections across Qatar.',
     description:
