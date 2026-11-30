@@ -354,7 +354,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-emerald-800 bg-emerald-50 hover:bg-emerald-600 hover:text-white border border-emerald-200 hover:border-emerald-600 rounded-lg underline decoration-emerald-600/30 underline-offset-4 hover:no-underline transition-colors whitespace-nowrap"
                     >
-                      <span>WhatsApp quote</span>
+                      <span>WhatsApp</span>
                     </a>
                   </div>
                 </article>
@@ -433,7 +433,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-emerald-800 bg-emerald-50 hover:bg-emerald-600 hover:text-white border border-emerald-200 hover:border-emerald-600 rounded-lg underline decoration-emerald-600/30 underline-offset-4 hover:no-underline transition-colors whitespace-nowrap"
                     >
-                      <span>WhatsApp quote</span>
+                      <span>WhatsApp</span>
                     </a>
                   </div>
                 </article>
