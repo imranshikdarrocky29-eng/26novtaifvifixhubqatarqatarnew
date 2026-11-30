@@ -50,7 +50,7 @@ export const COMPANY_INFO = {
 
 export function getWhatsAppUrl(message?: string): string {
   const defaultMsg =
-    'Hello FixHub Qatar, I would like to request a plumbing service or quotation.';
+    'Hello FixHub Qatar, I would like to request a maintenance service.';
   return `https://wa.me/${COMPANY_INFO.whatsappNumber}?text=${encodeURIComponent(
     message || defaultMsg
   )}`;
