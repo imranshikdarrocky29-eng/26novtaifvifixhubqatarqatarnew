@@ -6,8 +6,7 @@ import tvImg from '../assets/images/trade_tv_installation_1795110282513.jpg';
 import handymanImg from '../assets/images/trade_handyman_service_1795110282274.jpg';
 import acImg from '../assets/images/trade_ac_maintenance_1795110282693.jpg';
 import weldingImg from '../assets/images/trade_welding_service_1795110283276.jpg';
-
-const plumbingServiceImage = '/assets/aistudio/service-plumbing-reference.png';
+import plumbingServiceImage from '../assets/images/plumber_pipe_repair_doha_1795883428768.jpg';
 const electricImg = '/assets/aistudio/electrician-service-generated.png';
 
 export interface OurServiceMenuItem {
@@ -47,7 +46,7 @@ export const OUR_SERVICES_MENU: OurServiceMenuItem[] = [
     summary:
       'Emergency pipe leak repairs, acoustic leak detection, drain cleaning, water heaters, rooftop tanks, bathroom & kitchen plumbing across Qatar.',
     image: plumbingServiceImage,
-    imageAlt: 'FixHub Qatar plumber checking a residential pipe manifold and water pressure system in Doha',
+    imageAlt: 'FixHub Qatar plumber using an adjustable wrench to repair a residential pipe assembly in Doha',
   },
   {
     index: '02',
