@@ -42,7 +42,7 @@ export function FloatingContactButtons() {
         >
           <WhatsAppIcon className="w-5 h-5 shrink-0" />
           <span className="pointer-events-none opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-150 absolute right-full mr-2.5 px-3 py-1.5 rounded-lg bg-emerald-700 text-white text-xs font-semibold shadow-md whitespace-nowrap">
-            WhatsApp
+            WhatsApp Us
           </span>
         </a>
       </div>
@@ -73,7 +73,7 @@ export function FloatingContactButtons() {
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold whitespace-nowrap"
           >
             <WhatsAppIcon className="w-3.5 h-3.5 shrink-0" />
-            <span>WhatsApp</span>
+            <span>WhatsApp Us</span>
           </a>
         </div>
       </div>
