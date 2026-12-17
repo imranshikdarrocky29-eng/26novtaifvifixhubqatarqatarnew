@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Wrench } from 'lucide-react';
 
 interface ResilientImageProps {
@@ -17,6 +17,10 @@ export function ResilientImage({
   fallbackLabel,
 }: ResilientImageProps) {
   const [hasError, setHasError] = useState(false);
+
+  useEffect(() => {
+    setHasError(false);
+  }, [src]);
 
   if (hasError) {
     return (

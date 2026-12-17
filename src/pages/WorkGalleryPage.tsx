@@ -90,7 +90,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
       'Serviced twin central hot-water storage tanks, inline circulation pumps, and header valves.',
     image: '/assets/aistudio/WhatsApp_Image_2026-11-26_at_6.45.42_PM__4__04d9a89f.jpeg',
     imageAlt: 'Dual commercial central water heaters with booster circulation pumps and shut-off valves',
-    route: { page: 'service-detail', slug: 'pipe-installation-and-replacement' },
+    route: { page: 'service-detail', slug: 'pipe-installation-repair-and-replacement' },
   },
   {
     id: 'rooftop-satellite-dishes',

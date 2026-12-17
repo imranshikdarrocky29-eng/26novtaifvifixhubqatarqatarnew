@@ -1,4 +1,4 @@
-import heroImg from '../assets/images/hero_plumbing_doha_1794689216110.jpg';
+import heroImg from '../assets/images/plumber_pipe_repair_doha_1795883428768.jpg';
 import bathroomImg from '../assets/images/bathroom_renovation_qatar_1794689215494.jpg';
 import commercialImg from '../assets/images/commercial_plumbing_system_1794689216317.jpg';
 import heaterImg from '../assets/images/water_heater_maintenance_1794689216516.jpg';
